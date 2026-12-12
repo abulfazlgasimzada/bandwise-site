@@ -1,4 +1,4 @@
-const RELEASE_API = 'https://api.github.com/repos/wdest/ielts-app/releases/latest'
+const RELEASE_API = 'https://api.github.com/repos/abulfazlgasimzada/ielts-app/releases/latest'
 
 export function detectOS(userAgent, platform = '', touchPoints = 0) {
   if (/iPhone|iPad|iPod|Android/i.test(userAgent)) return 'other'

@@ -8,7 +8,7 @@ const linux = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 S
 const iphone = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148'
 const ipad = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Safari/605.1.15'
 
-const base = 'https://github.com/wdest/ielts-app/releases/download/v1.0.3/'
+const base = 'https://github.com/abulfazlgasimzada/ielts-app/releases/download/v1.0.3/'
 const assets = [
   'Bandwise-1.0.3-mac.dmg',
   'Bandwise-1.0.3-mac.dmg.blockmap',
